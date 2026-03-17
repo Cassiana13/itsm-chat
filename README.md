@@ -12,7 +12,7 @@
 
 ## 📋 Sobre o Projeto
 
-Este projeto nasceu da interseção entre **Governança de TI** e **desenvolvimento de software** — construído por um profissional que vive os dois mundos no dia a dia.
+Este projeto nasceu da interseção entre **Governança de TI** e **desenvolvimento de software** — construído por um profissional que ama os dois mundos.
 
 A ideia central é simples: transformar boas práticas de ITSM em código funcional. O sistema implementa na prática os conceitos do **ITIL v4** — gestão de incidentes, catálogo de serviços, fluxo de atendimento e rastreabilidade de chamados — em uma plataforma moderna com IA e monitoramento integrados.
 

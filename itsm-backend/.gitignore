@@ -1,0 +1,25 @@
+# itsm-backend/.gitignore
+
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+!.env.example
+
+# Banco de dados — não versionar dados
+database.db
+database.db-shm
+database.db-wal
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
